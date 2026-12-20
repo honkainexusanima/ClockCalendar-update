@@ -412,6 +412,7 @@
   "该源暂无地址": "No address for this source",
   "语言包是 JSON 文本，切换语言不会影响闹钟、日程、待办与字体设置。下载会校验文件大小与 SHA-256，校验失败不会切换当前语言。": "Language packs are JSON text. Switching language does not affect alarms, events, tasks or fonts. Downloads verify size and SHA-256; a failed check never switches the current language.",
   "豆包源": "Doubao",
-  "选择语言包开始下载": "Choose a language pack to start"
+  "选择语言包开始下载": "Choose a language pack to start",
+  "正在下载 %s · %s": "Downloading %s · %s"
  }
 }
