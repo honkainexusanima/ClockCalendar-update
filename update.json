@@ -1,11 +1,11 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "apkUrl": "https://aka.doubaocdn.com/s/swsJRBle1M",
-  "apkUrlGithub": "https://github.com/honkainexusanima/ClockCalendar/releases/download/v1.0.0/ClockCalendar-1.0.0.apk",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/swsJRBle1M",
-  "size": 98901,
-  "sha256": "4f2d2672e71af14f5d242cb8f209650d6d16949d37c32f570d34b5b63c05cafa",
-  "notes": "首个版本：时钟、闹钟、日历、计时器、秒表；四语言、字体、主题、应用内更新",
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "apkUrl": "https://aka.doubaocdn.com/s/EMcgERZjQc",
+  "apkUrlGithub": "https://github.com/honkainexusanima/ClockCalendar/releases/download/v1.1.0/ClockCalendar-1.1.0.apk",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/EMcgERZjQc",
+  "size": 115285,
+  "sha256": "1502dc00f8a7183f8a0b1c76c483dfbadce3967a2a0c468bc3195063a183426d",
+  "notes": "功能扩充与页面布局重做：夜间大字时钟、日程搜索、闹钟系统铃声与响铃时长、日程颜色与自定义提醒、议程视图、秒表最快最慢；四个页面全部重做。",
   "updated": "2026-12-20"
 }
