@@ -1,11 +1,11 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3.0",
-  "apkUrl": "https://aka.doubaocdn.com/s/K3xaBQYKUB",
-  "apkUrlGithub": "https://github.com/honkainexusanima/ClockCalendar/releases/download/v1.3.0/ClockCalendar-1.3.0.apk",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/K3xaBQYKUB",
-  "size": 135765,
-  "sha256": "40856613bb44b399985f2cf2535243091c7131d1589baccb194380595eb94394",
-  "notes": "日历新增周/日/年视图（月/周/日/年/议程/待办六段切换），周视图含农历与日程待办数量，年视图 12 月宫格；跳转日期可手输年月日无上下限；计时器可手输时间（90、1:30、1:05:30）；新增夜间模式（关闭/常开/自动 22:00-7:00）。",
+  "versionCode": 5,
+  "versionName": "1.4.0",
+  "apkUrl": "https://aka.doubaocdn.com/s/k71uopMUa4",
+  "apkUrlGithub": "https://github.com/honkainexusanima/ClockCalendar/releases/download/v1.4.0/ClockCalendar-1.4.0.apk",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/k71uopMUa4",
+  "size": 131669,
+  "sha256": "c1b950d808aa47d9627c9baab30354b1d7ca4a67fa729e6218b98f33f2d173c9",
+  "notes": "语言改为可选语言包（简体中文内置，繁體中文/English/日本語 可下载可删除，豆包+GitHub 双源校验）；新增语言管理页与字体管理页；在线字体 9 款引用米游社手表版字体库，支持压缩版/原版、应用、删除与本地导入。",
   "updated": "2026-12-20"
 }
