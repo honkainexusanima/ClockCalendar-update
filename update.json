@@ -1,11 +1,11 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5.0",
-  "apkUrl": "https://aka.doubaocdn.com/s/AG7oTlKOve",
-  "apkUrlGithub": "https://github.com/honkainexusanima/ClockCalendar/releases/download/v1.5.0/ClockCalendar-1.5.0.apk",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/AG7oTlKOve",
-  "size": 115427,
-  "sha256": "a038cd8f3269e3c22181695b8e3b9f1b091090a0f2254c939a04c28e82129260",
-  "notes": "新增二十四节气、日程冲突提醒、备份与恢复（JSON 导出/导入）、桌面时钟小部件、秒表跨进程保留；改用 R8 裁剪并去掉调试信息，APK 缩小约 12%（131,669 → 115,427 字节）。",
+  "versionCode": 7,
+  "versionName": "1.6.0",
+  "apkUrl": "https://aka.doubaocdn.com/s/4SgciFibtL",
+  "apkUrlGithub": "https://github.com/honkainexusanima/ClockCalendar/releases/download/v1.6.0/ClockCalendar-1.6.0.apk",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/4SgciFibtL",
+  "size": 123917,
+  "sha256": "f3b852afe9b8c4bbe74db14cde89feb1eeb06ee8c2c3f6954fd39acae88dda7e",
+  "notes": "新增月历组件与今日日程组件（今天圈选、日程金点、农历/节气、最多 4 条日程），设置新增「桌面组件」页可一键添加到桌面并立即刷新；语言包 1.6.0 补齐组件文案。",
   "updated": "2026-12-21"
 }
