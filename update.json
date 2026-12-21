@@ -1,11 +1,11 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4.0",
-  "apkUrl": "https://aka.doubaocdn.com/s/k71uopMUa4",
-  "apkUrlGithub": "https://github.com/honkainexusanima/ClockCalendar/releases/download/v1.4.0/ClockCalendar-1.4.0.apk",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/k71uopMUa4",
-  "size": 131669,
-  "sha256": "c1b950d808aa47d9627c9baab30354b1d7ca4a67fa729e6218b98f33f2d173c9",
-  "notes": "语言改为可选语言包（简体中文内置，繁體中文/English/日本語 可下载可删除，豆包+GitHub 双源校验）；新增语言管理页与字体管理页；在线字体 9 款引用米游社手表版字体库，支持压缩版/原版、应用、删除与本地导入。",
-  "updated": "2026-12-20"
+  "versionCode": 6,
+  "versionName": "1.5.0",
+  "apkUrl": "https://aka.doubaocdn.com/s/AG7oTlKOve",
+  "apkUrlGithub": "https://github.com/honkainexusanima/ClockCalendar/releases/download/v1.5.0/ClockCalendar-1.5.0.apk",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/AG7oTlKOve",
+  "size": 115427,
+  "sha256": "a038cd8f3269e3c22181695b8e3b9f1b091090a0f2254c939a04c28e82129260",
+  "notes": "新增二十四节气、日程冲突提醒、备份与恢复（JSON 导出/导入）、桌面时钟小部件、秒表跨进程保留；改用 R8 裁剪并去掉调试信息，APK 缩小约 12%（131,669 → 115,427 字节）。",
+  "updated": "2026-12-21"
 }
